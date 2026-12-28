@@ -33,8 +33,8 @@ spec.loader.exec_module(mod)
 
 def test_exact_13_methods_109_attack_9_ablations():
     assert len(BASELINE_METHOD_IDS)==12
-    assert len(DEFAULT_METHOD_IDS)==13
-    assert len(set(DEFAULT_METHOD_IDS))==13
+    assert len(DEFAULT_METHOD_IDS)==14
+    assert len(set(DEFAULT_METHOD_IDS))==14
     assert DEFAULT_METHOD_IDS[-1]=='proposal'
     assert len(default_attack_suite(False,'full'))==109
     assert len(PROPOSAL_ABLATION_VARIANTS)==9
